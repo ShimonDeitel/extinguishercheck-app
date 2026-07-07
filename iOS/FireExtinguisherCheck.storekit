@@ -1,0 +1,40 @@
+{
+  "identifier": "SK_CONFIG",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {},
+  "subscriptionGroups": [
+    {
+      "id": "SUBGROUP1",
+      "localizations": [],
+      "name": "Fire Extinguisher Check Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "1.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "SUB1",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Unlimited extinguishers, recurring check reminders, and inspection photo log",
+              "displayName": "Fire Extinguisher Check Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.shimondeitel.extcheck.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Fire Extinguisher Check Pro Monthly",
+          "subscriptionGroupID": "SUBGROUP1",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
